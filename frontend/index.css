@@ -1,27 +1,59 @@
-.card{
-    border:solid;
+.nav {
+    border: 2px solid black;
+    padding: 20px;
+    text-align: center;
+    background-color: bisque;
+    color: black;
+}
+
+body {
+    margin: 0px;
+}
+
+.nav a {
+    color: black;
+    text-underline-offset: unset;
+    padding: 10px;
+    text-decoration: none;
+    border-color: brown;
+}
+
+.nav a:hover {
+    background-color: purple;
+}
+
+a {
+    color: black;
+}
+
+.card {
+    border: solid;
     border-radius: 25px;
     border-color: black;
-    width: 400px;
-    overflow:hidden;
+    width: 300px;
+    overflow: hidden;
     margin: Auto;
-    margin-top:50px;
+    margin-top: 50px;
     text-align: center;
 
 
 }
-.card img{
-    width:100%;
+
+.card img {
+    width: 100%;
 }
-.card button{
-    border-radius: 25px;;
+
+.card button {
+    border-radius: 25px;
+    ;
     padding: 5px;
-    width:200px;
-    margin-bottom:10px;
-    
+    width: 200px;
+    margin-bottom: 10px;
+
 }
-.card button:hover{
-background-color:purple;
-cursor:pointer;
+
+.card button:hover {
+    background-color: purple;
+    cursor: pointer;
 
 }

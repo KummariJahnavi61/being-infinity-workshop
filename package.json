@@ -1,4 +1,5 @@
 {
+  "$schema": "https://json.schemastore.org/package.json",
   "name": "being-infinity-workshop",
   "version": "1.0.0",
   "description": "",
